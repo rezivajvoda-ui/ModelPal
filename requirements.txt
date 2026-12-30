@@ -1,0 +1,16 @@
+Flask>=3.0
+python-dotenv>=1.0
+imageio-ffmpeg>=0.4
+Pillow>=10.0        # profile pictures: square-crop + resize to 400x400
+gunicorn>=21.2      # production server (Railway)
+
+# --- optional extras (uncomment what you need) ---
+# Google Drive backend
+# google-api-python-client>=2.100
+# google-auth>=2.20
+# google-auth-httplib2>=0.1
+# Music recognition without ACRCloud keys
+# shazamio>=0.6
+# OCR for burned-in captions (also needs the `tesseract` binary)
+# pytesseract>=0.3
+
